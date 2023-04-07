@@ -13,14 +13,14 @@
 
 #### How did you obtain it?
 1. Company data
-    > direct agreement with company 
-    > public agreement 
-	- city state fed (eg. NYC)
-	- API
+    -> direct agreement with company 
+    -> public agreement 
+	-> city state fed (eg. NYC)
+	-> API
 2. Human subject - survey
 3. Gov
-    > census
-    > tax 
+    -> census
+    -> tax 
 
 #### other criteria to consider 
 - temporal dimension of companies that started and close since 2014/2015
