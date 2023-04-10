@@ -27,17 +27,21 @@ Guide for testing research queries in Web of Science
 > * passenger
 > * customer
 > * user
+> * ridehail
+> * rideshare
+> * delivery
+> * for-hire
 3. Environment
 > * emissions
 > * "carbon footprint"
 4. Economy
+> * labor
 > * restaurant
 > * wage
 > * job / "job creation"
-> * value ((eg. GDP))
+> * value
+> * GDP
 
-
-- I tested "Amazon Flex"+ driver and got one result: https://www.webofscience.com/wos/woscc/summary/b8173632-ce3c-4f57-b2ea-6d04c24db605-80bff1a3/relevance/1
 
 
 
