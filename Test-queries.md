@@ -38,9 +38,10 @@ Guide for testing research queries in Web of Science
 > * labor
 > * restaurant
 > * wage
-> * job / "job creation"
+> * job / "job creation" / employment
 > * value
 > * GDP
+> * gig
 
 
 
