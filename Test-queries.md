@@ -1,7 +1,8 @@
-Test research queries in Web of Science and document query parameters in GH issues
+Guide for testing research queries in Web of Science
+--
 
-#### Query facets: platform name(s) + claim keyword(s)
-- Studies published after 2014
+### Query facets: platform name(s) + claim keyword(s)
+- We are looking for studies published after 2014
 
 #### PLATFORMS: Inclusion criteria is largely drawn from [International Labour Office et al., 2022][^1] and our other sources on the top-rated rideshare and food delivery companies[^2]:
 1. Workers are "geographically-tethered" - Rideshare, Food delivery
@@ -36,7 +37,7 @@ Test research queries in Web of Science and document query parameters in GH issu
 > * value ((eg. GDP))
 
 
-#### I tested "Amazon Flex"+ driver and got one result: https://www.webofscience.com/wos/woscc/summary/b8173632-ce3c-4f57-b2ea-6d04c24db605-80bff1a3/relevance/1
+- I tested "Amazon Flex"+ driver and got one result: https://www.webofscience.com/wos/woscc/summary/b8173632-ce3c-4f57-b2ea-6d04c24db605-80bff1a3/relevance/1
 
 
 
