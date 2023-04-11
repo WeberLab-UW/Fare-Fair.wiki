@@ -43,6 +43,7 @@ Guide for testing research queries in Web of Science
 > * value
 > * GDP
 > * gig
+> * entrepreneur*
 
 [^1]: International Labour Office, Bessa, I., Joyce, S., Neumann, D., Stuart, M., Trappmann, V., & Umney, C. (2022). A global analysis of worker protest in digital labour platforms (Vol. 70). ILO. https://doi.org/10.54394/CTNG4947
 
