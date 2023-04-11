@@ -3,8 +3,9 @@ Guide for testing research queries in Web of Science
 
 ### Query facets: platform name(s) + claim keyword(s)
 - We are looking for studies published after 2014
+- Note: "Citation topics" might be a useful way to filter results
 
-#### PLATFORMS: Inclusion criteria is largely drawn from [International Labour Office et al., 2022][^1] and our other sources on the top-rated rideshare and food delivery companies[^2]:
+#### PLATFORMS: Inclusion criteria is largely drawn from the International Labour Office[^1] and our other sources on the top-rated rideshare and food delivery companies[^2]: 
 1. Workers are "geographically-tethered" - Rideshare, Food delivery
 2. Platform companies with a global presence (operating in two or more world regions): Uber, Uber Eats, Deliveroo, Cabify, Glovo, Bolt, Foodora and Zomato
 3. Platform companies with a significant presence in regional markets: Ola and Swiggy in India; Rappi and PedidosYa in South America; Meituan, Ele.me and DiDi in China; Grubhub, DoorDash, Instacart and Postmates in North America; Jumia Food and Little Cab in Africa; and Careem for North Africa and the Middle East. 
@@ -43,7 +44,9 @@ Guide for testing research queries in Web of Science
 > * GDP
 > * gig
 
+[^1]: International Labour Office, Bessa, I., Joyce, S., Neumann, D., Stuart, M., Trappmann, V., & Umney, C. (2022). A global analysis of worker protest in digital labour platforms (Vol. 70). ILO. https://doi.org/10.54394/CTNG4947
 
+[^2]: [[Notes 04.06]]
 
 
 
