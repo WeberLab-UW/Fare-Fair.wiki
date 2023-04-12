@@ -41,6 +41,7 @@ Guide for testing research queries in Web of Science
 > * wage
 > * job / "job creation" / employment
 > * value
+> * demand
 > * GDP
 > * gig
 > * sharing
